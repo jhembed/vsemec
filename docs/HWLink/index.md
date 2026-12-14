@@ -25,6 +25,28 @@
  
 >  💡  **META版本的实际物理速度 = 设置速度 X 5。例如在使用Keil时，设置速度为1M，实际物理速度为5M，最高支持50M。**
 
+## 固件升级
+
+### 方式1：使用上位机在线升级
+
+> 💡💡 **注意：使用上位机升级固件，需要编译版本≥2026-07-24** 💡💡
+
+>  最新上位机下载，见《[DAPLink上位机](../DAPLinkUtility/index.md)》。
+> 
+> ![](./assets/上位机固件升级版本要求.png)
+
+升级步骤：
+
+打开上位机->菜单栏->帮助->固件升级。
+
+点击固件升级后，会先检查更新，如果没有更新会提示已是最新版本。点击`继续升级`，将同步到最新版本。
+
+![在线升级步骤](./assets/在线升级步骤.png)
+
+### 方式2：使用虚拟U盘升级
+
+> 💡💡 **注意：请优先使用最新上位机，并使用方式1升级固件！** 💡💡
+
 HW-Link_LITE升级文件下载：[点击此处下载（v1.0.1）](https://raw.giteeusercontent.com/jhembed/updater/raw/main/HW-Link_LITE_v1.0.1.ufw)
 
 HW-Link_META升级文件下载：[点击此处下载（v1.0.2）](https://raw.giteeusercontent.com/jhembed/updater/raw/main/HW-Link_META_v1.0.2.ufw)

@@ -9,7 +9,11 @@
 - 本软件支持的型号，本店硬件均支持**脱机烧录**
 - V0.0.24版本是最后一版支持第三方DAPLink硬件
 - V1.0.0版本之后的版本**只能使用本店硬件**
- 
+
+## 软件下载
+
+- 百度云网盘：[https://pan.baidu.com/s/5isepgphcrZYN0uN-tT0kIg](https://pan.baidu.com/s/5isepgphcrZYN0uN-tT0kIg)
+
 ## 重要通知
 
 **各位小伙伴，大家好！**
@@ -34,10 +38,6 @@ DAPLinkUtility 即将迎来重要的里程碑——从 V0.0.X 正式迈向 V1.X.
 感谢大家长期以来对 DAPLinkUtility 的支持与包容。新的征程，期待与您继续同行！
 
 2026年7月1日
-
-## 软件下载
-
-- 百度云网盘：[https://pan.baidu.com/s/5isepgphcrZYN0uN-tT0kIg](https://pan.baidu.com/s/5isepgphcrZYN0uN-tT0kIg)
 
 ## 软件介绍
 

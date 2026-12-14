@@ -21,8 +21,8 @@ nav:
       - EasyFlasher-LITE脱机烧录器: EasyFlasher-LITE/index.md
       - EasyFlasher-MINI脱机烧录器: EasyFlasher-MINI/index.md
   - DAPLink仿真器:
-      - HWLink超高速调试器: HWLink/index.md
-      - AKLinkW无线调试器: HWLinkW/index.md
+      - 超高速DAPLink: HWLink/index.md
+      - 无线DAPLink: HWLinkW/index.md
   - DAPLink上位机: DAPLinkUtility/index.md
   - EasyFlasher脱机烧录配置软件: EasyFlasher/index.md
   - 其他:
